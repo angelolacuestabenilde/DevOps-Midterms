@@ -1,0 +1,4 @@
+* 210fbbd Add docker-compose configuration
+* 486a1c0 Fix ALLOWED_HOSTS for VM access
+* 9f0c082 Add basic Django project
+* 0a7b006 Initial project structure
